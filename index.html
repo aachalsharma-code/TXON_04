@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA — Thoughtfully chosen. Beautifully made.</title>
+  <meta name="description" content="Discover NOVA's curated collection of everyday electronics, fashion, homeware, accessories, and lifestyle goods.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Skip to catalog</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="NOVA home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-wordmark">NOVA</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#discover" class="nav-link">Discover</a>
+        <a href="#catalog" class="nav-link">All products</a>
+        <a href="#catalog" class="nav-link" id="nav-new-arrivals">New arrivals</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="header-search-btn" aria-label="Search products">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="header-wishlist-btn" aria-label="View liked items" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+          </svg>
+          <span class="action-count" id="wishlist-count" aria-live="polite" hidden>0</span>
+        </button>
+
+        <button type="button" class="icon-btn bag-btn" id="header-cart-btn" aria-label="Open shopping bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="bag-count" id="cart-count" aria-live="polite">0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="menu-icon-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
+          <svg class="menu-icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav class="container mobile-nav-inner" aria-label="Mobile navigation">
+        <a href="#discover" class="mobile-nav-link">Discover</a>
+        <a href="#catalog" class="mobile-nav-link">All products</a>
+        <a href="#catalog" class="mobile-nav-link" id="mobile-new-arrivals">New arrivals</a>
+        <a href="#newsletter" class="mobile-nav-link">Journal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Full-Bleed Editorial Scene Hero -->
+    <section class="hero">
+      <img
+        src="assets/hero.jpg"
+        alt="Matte charcoal wireless headphones, speckled stoneware ceramic mug, brushed aluminum desk clock, and dark eucalyptus sprig on a warm plaster shelf"
+        width="1600"
+        height="1200"
+        fetchpriority="high"
+        class="hero-bg-image"
+      >
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-stage">
+        <div class="hero-content">
+          <p class="hero-label">
+            <span class="mono">01</span>
+            <span class="hero-label-sep" aria-hidden="true"></span>
+            <span>The Everyday Collection — 2026</span>
+          </p>
+          <h1 class="hero-title">Find your next favourite</h1>
+          <p class="hero-subtitle">Objects chosen for material honesty, quiet form, and daily use across audio, apparel, homeware, and travel.</p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">
+              Explore collection
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#discover" class="hero-text-link">Featured edit</a>
+          </div>
+        </div>
+
+        <div class="hero-index" role="navigation" aria-label="Browse by category">
+          <button type="button" class="hero-index-item" data-hero-cat="Electronics">
+            <span class="mono hero-index-num">01</span>
+            <span class="hero-index-name">Electronics</span>
+            <span class="mono hero-index-count">05</span>
+          </button>
+          <button type="button" class="hero-index-item" data-hero-cat="Fashion">
+            <span class="mono hero-index-num">02</span>
+            <span class="hero-index-name">Fashion</span>
+            <span class="mono hero-index-count">05</span>
+          </button>
+          <button type="button" class="hero-index-item" data-hero-cat="Home & Living">
+            <span class="mono hero-index-num">03</span>
+            <span class="hero-index-name">Home &amp; Living</span>
+            <span class="mono hero-index-count">05</span>
+          </button>
+          <button type="button" class="hero-index-item" data-hero-cat="Accessories">
+            <span class="mono hero-index-num">04</span>
+            <span class="hero-index-name">Accessories</span>
+            <span class="mono hero-index-count">05</span>
+          </button>
+          <button type="button" class="hero-index-item" data-hero-cat="Lifestyle">
+            <span class="mono hero-index-num">05</span>
+            <span class="hero-index-name">Lifestyle</span>
+            <span class="mono hero-index-count">04</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Editorial Strip -->
+    <section class="featured-section" id="discover" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Featured edit</p>
+            <h2 class="section-title" id="featured-heading">Signature pieces for the season</h2>
+          </div>
+          <a href="#catalog" class="text-link">
+            Browse all
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="featured-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- Main Product Catalog -->
+    <section class="catalog-section" id="catalog" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <p class="section-kicker">Catalog</p>
+            <h2 class="section-title" id="catalog-heading">All products</h2>
+          </div>
+          <p class="result-count mono" id="result-count" aria-live="polite">0 / 0 items</p>
+        </div>
+
+        <!-- Search, Filter & Sort Toolbar -->
+        <div class="toolbar">
+          <div class="search-field">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Search by name or category"
+              aria-label="Search products by name or category"
+              autocomplete="off"
+            >
+            <button type="button" class="clear-search-btn" id="clear-search-btn" aria-label="Clear search" hidden>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </button>
+          </div>
+
+          <div class="sort-field">
+            <label for="sort-select" class="sort-label">Sort by</label>
+            <div class="select-wrap">
+              <select id="sort-select" class="sort-select" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating-desc">Highest Rated</option>
+                <option value="newest">Newest Arrivals</option>
+              </select>
+              <svg class="select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar" role="tablist" aria-label="Filter products by category" id="category-filters">
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-category="All">All products</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="Electronics">Electronics</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="Fashion">Fashion</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="Home & Living">Home &amp; Living</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="Accessories">Accessories</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="Lifestyle">Lifestyle</button>
+        </div>
+
+        <!-- Active Filter Banner (used when showing Liked items) -->
+        <div class="saved-filter-notice" id="saved-filter-notice" hidden>
+          <span>Showing liked items from your wishlist</span>
+          <button type="button" class="text-link" id="exit-saved-filter">Show all products</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="empty-state" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <h3 class="empty-title">No matching products</h3>
+          <p class="empty-copy" id="empty-copy">Try adjusting your search query or switching to another category.</p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container newsletter-inner">
+        <div class="newsletter-copy">
+          <p class="section-kicker">Dispatch</p>
+          <h2 class="section-title" id="newsletter-heading">Quiet updates, once a month</h2>
+          <p class="newsletter-text">Receive early access to small-batch releases and notes from the studio. No weekly promotions.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <div class="newsletter-row">
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="you@example.com" required autocomplete="email">
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+          <p class="form-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="NOVA home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-wordmark">NOVA</span>
+        </a>
+        <p class="footer-tagline">Thoughtfully chosen. Beautifully made.</p>
+        <p class="footer-meta">Bengaluru, India</p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Shop</h3>
+        <ul class="footer-links">
+          <li><a href="#catalog" data-footer-cat="All">All products</a></li>
+          <li><a href="#catalog" data-footer-cat="Electronics">Electronics</a></li>
+          <li><a href="#catalog" data-footer-cat="Fashion">Fashion</a></li>
+          <li><a href="#catalog" data-footer-cat="Home & Living">Home &amp; Living</a></li>
+          <li><a href="#catalog" data-footer-cat="Accessories">Accessories</a></li>
+          <li><a href="#catalog" data-footer-cat="Lifestyle">Lifestyle</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="#discover">Featured edit</a></li>
+          <li><a href="#catalog" id="footer-new-arrivals">New arrivals</a></li>
+          <li><a href="#newsletter">Studio dispatch</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Connect</h3>
+        <ul class="footer-links">
+          <li><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a></li>
+          <li><a href="https://x.com" target="_blank" rel="noreferrer">X / Twitter</a></li>
+          <li><a href="https://pinterest.com" target="_blank" rel="noreferrer">Pinterest</a></li>
+          <li><a href="mailto:hello@nova-objects.example">hello@nova-objects.example</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copyright">&copy; 2026 NOVA Studio. All prices in INR.</p>
+      <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        Back to top
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel" role="document">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close product details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal-grid">
+        <div class="modal-image-wrap">
+          <img id="modal-image" src="" alt="" class="modal-image">
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-top-meta">
+            <span class="modal-category" id="modal-category"></span>
+            <span class="modal-availability" id="modal-availability"></span>
+          </div>
+
+          <h2 class="modal-title" id="modal-title"></h2>
+
+          <div class="modal-rating">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+            </svg>
+            <span class="mono" id="modal-rating-value"></span>
+            <span class="modal-reviews" id="modal-reviews"></span>
+          </div>
+
+          <div class="modal-pricing">
+            <span class="modal-price mono" id="modal-price"></span>
+            <span class="modal-original-price mono" id="modal-original-price" hidden></span>
+            <span class="modal-discount mono" id="modal-discount" hidden></span>
+          </div>
+
+          <p class="modal-description" id="modal-description"></p>
+
+          <div class="modal-controls">
+            <div class="qty-selector" aria-label="Quantity selector">
+              <button type="button" class="qty-btn" id="qty-decrease" aria-label="Decrease quantity">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                </svg>
+              </button>
+              <span class="qty-value mono" id="qty-value" aria-live="polite">1</span>
+              <button type="button" class="qty-btn" id="qty-increase" aria-label="Increase quantity">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                  <path d="M12 5v14"></path>
+                  <path d="M5 12h14"></path>
+                </svg>
+              </button>
+            </div>
+
+            <button type="button" class="btn btn-primary modal-add-btn" id="modal-add-to-cart">Add to bag</button>
+            <button type="button" class="icon-btn modal-wish-btn" id="modal-wishlist-btn" aria-label="Save to wishlist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <h2 class="drawer-title" id="drawer-title">Shopping bag</h2>
+          <p class="drawer-count mono" id="drawer-count">0 items</p>
+        </div>
+        <button type="button" class="icon-btn" id="drawer-close" aria-label="Close shopping bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="cart-items"></div>
+
+      <div class="drawer-footer" id="cart-footer" hidden>
+        <div class="drawer-subtotal">
+          <span>Subtotal</span>
+          <span class="mono" id="cart-subtotal">₹0</span>
+        </div>
+        <p class="drawer-note">Taxes and complimentary shipping included on all orders above ₹2,500.</p>
+        <button type="button" class="btn btn-primary drawer-checkout-btn" id="checkout-demo-btn">Proceed to checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
